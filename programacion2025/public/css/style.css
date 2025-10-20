@@ -1,0 +1,44 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Oswald:wght@200..700&family=Playwrite+DE+Grund+Guides&display=swap');
+
+
+
+
+body{
+    background-color: #b2c9cf1e;
+
+}
+
+
+h1{
+    color: rebeccapurple;
+    font-family: 'https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund+Guides&display=swap';
+}
+
+.subtitulo{
+    color: rgba(82, 6, 59, 0.705);
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.principal{
+    color: rgb(37, 76, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.parrafo{
+   color: rgb(40, 5, 73);
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 18px;
+}
+a{
+color: rgb(85, 48, 2);
+    font-size: 12px;
+}
+.listado{
+    color:rgba(80, 6, 74, 0.788);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    
+}
+
